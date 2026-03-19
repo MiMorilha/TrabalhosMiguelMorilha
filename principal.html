@@ -1,0 +1,31 @@
+<!DOCTYPE html> <!--Versão do documento HTML5-->
+<html lang="pt-BR"> <!--Define o idioma para o português do Brasil-->
+<head>
+    <meta charset="UTF-8"> <!--Codificador UTF-8 para reconhecer-->
+                           <!--caracteres do idioma português - BR-->
+   
+    <!--Responsividade do layout do navegador-->                       
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title> <!--Título da página-->
+    <link rel="stylesheet" href="estilo.css"> <!--Aplica o estilo CSS-->
+</head>
+<body>
+    <div class="container"> <!--Insere o conteiner--> 
+        <h2>Página Principal</h2> <!--Título do cabeçalho do conteiner-->
+        
+        <!--Mensagem simples com uma tag de parágrafo-->
+        <p>Você está logado.</p>
+        <button id="logout">Logout</button> <!--Botão para desconectar-->
+    </div>
+    <script>
+        // Método do JavaScript para adicionar um evento de clique ao botão
+        document.getElementById("logout").addEventListener("click", function(){
+            
+            // Remove os dados do usuário cadastrados no localStorage
+            localStorage.removeItem("usuarioCadastrado");
+            // Redireciona para a página de Login
+            window.location.href = "index_1.html";
+        });
+    </script>
+</body>
+</html>
